@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = []
+default-members = []
+
+[workspace.package]
+version = "0.1.0"
+authors = "hxyulin <hxyulin@hxyulin.dev>"
+edition = "2024"
+rust-version = "1.95"
+description = "<default description>"
+readme = "README.md"
+homepage = "hxyulin.github.io"
+repository = "https://github.com/hxyulin/useful-templates.git"
+license = "MIT"
+
+[workspace.metadata]
+
+[workspace.dependencies]
